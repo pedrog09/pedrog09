@@ -3,10 +3,11 @@
 					src="https://github.com/abhisheknaiidu/abhisheknaiidu/raw/master/code.gif?raw=true"/> 
 
 ## Hello There! I’m Pedro Guilherme
-   Computer Science student at Instituto Federal de Ciência e Tecnologia do Ceará ( IFCE )
+   I am a Computer Scientist and currently corporate Software Engineer 
 ###   - About me
 
-- 🌱 I’m learning Cyber Security and playing CTF at TryHackMe and HackTheBox
+- 🌱 I’m learning Cyber Security and playing CTF at TryHackMe and HackTheBox. 
+	  Also playing with AI in both contexts
 
 - 🐱‍👤 𝔻𝕖𝕧 |  ℂ, ℂ#, ℙ𝕪𝕥𝕙𝕠𝕟
 
